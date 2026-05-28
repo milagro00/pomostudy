@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512">
+  <!-- Pétalos traseros -->
+  <circle cx="50" cy="22" r="18" fill="#E58C8A" />
+  <circle cx="50" cy="78" r="18" fill="#E58C8A" />
+  <circle cx="22" cy="50" r="18" fill="#E58C8A" />
+  <circle cx="78" cy="50" r="18" fill="#E58C8A" />
+  
+  <!-- Pétalos delanteros -->
+  <circle cx="30" cy="30" r="18" fill="#FFB4A2" />
+  <circle cx="70" cy="30" r="18" fill="#FFB4A2" />
+  <circle cx="30" cy="70" r="18" fill="#FFB4A2" />
+  <circle cx="70" cy="70" r="18" fill="#FFB4A2" />
+
+  <!-- Centro de la flor -->
+  <circle cx="50" cy="50" r="16" fill="#FFF9F0" />
+  <circle cx="50" cy="50" r="8" fill="#E58C8A" />
+</svg>
